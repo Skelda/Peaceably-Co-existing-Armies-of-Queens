@@ -144,6 +144,48 @@ Následující instance slouží k ověření obou možných výsledků SAT solv
 | 7×7, 7 dam každé barvy | `python3 main.py 7 7` | SAT |
 | 7×7, 8 dam každé barvy | `python3 main.py 7 8` | UNSAT |
 
+
+
+Netriviální splnitelná instance:
+
+```
+> python3 main.py 30 100
+
+s SATISFIABLE
+W W . . W W W W W W . . . . . . . . W W . . W . . . W W W .
+. W . . . W W W W W . . . . . . . . . W . . . . . . W W . .
+. . . . W . W W W W . . . . . . . . W W . . W . . . W . . .
+. . . . W W . W W W . . . . . . . . W W . . W . . . . . W .
+. . . . W W W . W W . . . . . . . . W . . . W . . . . W W .
+. . . . . W W W . W . . . . . . . . . W . . W W . . W W W .
+W . . . . . W W W . . . . . . . . . W W . . . . . . W . . .
+W W . . . . . W W W . . . . . . . . W W . . . . . . W . . .
+. W . . . . . . W W . . . . . . . . W W . . . . . . . . . .
+W . . . . . . . . W . . . . . . . . W W . . W W . . . . . .
+. W . . . . . . . . . . . . . . . . W . . . W W . . . . . .
+. . . . W W . . . . . . . . . . . . . . . . W . . . . . . .
+. . . . . W W . . . . . . . . . . . . W . . . . . . . . . .
+. . . . . . . . . . B . . . . . B . . . . . . . . . . . . .
+. . . . . . . W W . . . . . . . . . W W . . . . . . . . . .
+. . . . . . . . . . . . . . B . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . B B . . . . . . . . . . . . . . .
+. . . . . . . . . . . . B B . . . . . . B . . . . . . . . .
+. . . . . . . . . . . . . . . . B B . . . B . . . . . . . .
+. . . . . . . . . . . B . . . B B B . . . . . . . . . . . .
+. . . . . . . . . . B . . . . B B B . . . . . . . . . . . .
+. . . . . . . . . . . . . B . . B B . . B . . . B . . . . .
+. . . . . . . . . . . . B . B . . B . . B B . . . B . . . .
+. . . . . . . . . . . B B B . B . . . . B B . . . . . . . .
+. . . . . . . . . . B B B B B . B . . . B B . . . . . . . .
+. . . . . . . . . . B B B B B B . B . . B B . . B . . . . .
+. . . B . . . . . . B B B B B B B . . . . B . . B B . . . B
+. . B B . . . . . . B B B B B B B B . . . . . . B B . . . .
+. . . . . . . . . . B B B B B B B B . . B . . . B B . . . .
+. . . . . . . . . . B B B B B B B B . . . B . . B B . . . .
+```
+
+
+
 Příkazem bez druhého argumentu lze získat maximální velikost armád:
 
 ```
