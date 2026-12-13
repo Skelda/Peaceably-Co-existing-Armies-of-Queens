@@ -1,4 +1,4 @@
-# Armády dam – SAT řešič
+# Armády dam – SAT solver
 
 ## Popis projektu
 
@@ -201,8 +201,10 @@ n|k|UNSAT [s]	|	Maximalizace [s]|
 
 ![UNSAT vs Max](unsat_max.jpg)
 
-Je vidět, že čas roste exponenciálně jak pro SAT, UNSAT tak i pro Max. Rzodíl je ale v konstantách. Ačkoli musí max řešit několik SAT, následné řešení UNSAt problému zabere mnohonásobně víc času. 
+### Shrnutí
 
+- **SAT s k = 1** roste polynomiálně: zdvojnásobení n zvětší čas zhruba 9krát. Odpovídá to počtu klauzulí O(n³).
+- **UNSAT a maximalizace** rostou přibližně exponenciálně. Maximalizace trvá skoro stejně jako samotná UNSAT instance, protože čas určuje poslední, nesplnitelné volání solveru.
 
 ### Note
 Generativní AI (GPT 6) bylo využito při vytváření tohoto README.md souboru. Konkrétně při úpravách formátování - převážně tabulky - a přepisu logických formulí do markdownu. Veškerý kód v main.py i příklady a experimenty byly vytvořené a napsané mnou.
